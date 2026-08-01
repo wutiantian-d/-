@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>o.webp</file>
+        <file>t.webp</file>
+        <file>te.webp</file>
+        <file>f.webp</file>
+        <file>www.webp</file>
+        <file>back.webp</file>
+        <file>qq.webp</file>
+        <file>shu.png</file>
+        <file>zhong.png</file>
+        <file>zuo.png</file>
+        <file>gou.jpg</file>
+        <file>c1.webp</file>
+        <file>c2.webp</file>
+        <file>cc1.webp</file>
+        <file>cc2.webp</file>
+        <file>cc3.webp</file>
+        <file>ccc1.webp</file>
+        <file>ccc2.webp</file>
+        <file>xx.png</file>
+    </qresource>
+</RCC>

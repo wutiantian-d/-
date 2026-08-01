@@ -1,0 +1,20 @@
+# 构建输出目录
+build-*/
+debug/
+release/
+*.o
+*.exe
+
+# Qt 生成文件
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.pro.user
+
+# 数据库文件（用户数据，可选提交）
+user.db
+
+# 系统文件
+.DS_Store
+Thumbs.db
